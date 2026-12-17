@@ -1,7 +1,8 @@
-import socket 
-import request
-import argsparse
+import argparse
+import requests
+import re
 import sys
+from urllib.parse import urlparse
 
 FIREWALLS = {
 
