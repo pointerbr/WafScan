@@ -145,22 +145,3 @@ FIREWALLS = {
         "Versa Secure SD-WAN"
     ]
 }
-
-
-def list_firewalls():
-
-    total = 0
-
-    for category, products in FIREWALLS.items():
-
-        print(f"\n=== {category} ===")
-
-        for firewall in products:
-            print(f"  [+] {firewall}")
-            total += 1
-
-    print(f"\nTotal de entradas: {total}")
-
-
-if __name__ == "__main__":
-    list_firewalls()
