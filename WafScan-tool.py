@@ -5,7 +5,7 @@ import re
 import sys
 from urllib.parse import urlparse
 
-FIREWALLS = {
+firewalls = {
 
     "WAF": [
         "Cloudflare WAF",
